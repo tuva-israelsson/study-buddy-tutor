@@ -1,0 +1,34 @@
+.banner {
+  background-image:
+    linear-gradient(-225deg, rgba(0,0,0,0.80), rgba(0,0,0,0.20)),
+    url("../../images/banner-studybuddy.jpeg"); /* make sure name/ext match */
+  background-size: cover;
+  background-position: center;
+  padding: 150px 0;
+  height: 150px;
+}
+
+.banner h1 {
+  color: white;
+  font-size: 70px;
+  margin: 0 0 10px 0;
+  letter-spacing: 1px;
+  margin-top: -65px;
+}
+
+.banner h2 {
+  color: white;
+  font-size: 30px;
+  font-weight: bold;
+  opacity: 0.8; 
+  margin-bottom: 45px;
+}
+
+.banner .container {
+  text-align: center;
+}
+
+
+
+
+

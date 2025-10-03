@@ -1,0 +1,18 @@
+#card-with-avatar {
+	position: relative;
+}
+
+#card-with-avatar .avatar{
+	width: 80px;
+	height: 80px;
+	border-radius: 50%;
+	position: absolute;
+	top: 20px;
+	right: 20px;
+}
+
+
+#card-with-avatar h2,
+#card-with-avatar p,
+	padding-right: 100px;
+}

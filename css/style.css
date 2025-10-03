@@ -1,0 +1,39 @@
+@import url("https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400..800;1,400..800&family=Oswald:wght@200..700&display=swap");
+
+@import url("components/container.css");
+@import url("components/avatar.css");
+@import url("components/button.css");
+@import url("components/banner.css");
+@import url("components/form.css");
+@import url("components/card.css");
+
+body {
+	background-color: #F2E8CF;
+	color: rgba(56, 102, 65, 0.9);
+	font-family: "EB Garamond", serif;
+	font-size: 17px;
+	margin: 0;
+}
+
+h1, h2, h3 {
+	font-family: "Oswald", sans-serif;
+	color: #386641;
+	font-weight: bold;
+}
+
+h1 {font-size: 32px}
+h2 {font-size: 24px}
+h3 {font-size: 17px}
+
+a {
+	text-decoration: none;
+	color: #386641;
+}
+
+a:hover {color: #f2e8cf;
+}
+
+
+
+
+

@@ -1,0 +1,14 @@
+.btn-green {
+	background-color: #A7C957;
+	padding: 10px 50px;
+	border-radius: 4px;
+	color: white;
+	font-weight: bold;
+	font-family: "Oswald", sans-serif;
+	letter-spacing: 2px;
+	font-size: 35px;
+}
+
+.btn-green:hover { 
+	background-color: rgb(106, 153, 78);
+}
